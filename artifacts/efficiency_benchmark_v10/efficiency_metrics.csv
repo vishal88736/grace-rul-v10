@@ -1,0 +1,17 @@
+metric,value,unit,note
+trainable_parameters,348976.0,parameters,exported artifact
+parameters_detector,37909.0,parameters,module
+parameters_generator,176533.0,parameters,module
+parameters_predictor,132325.0,parameters,module
+parameters_corrector,2209.0,parameters,module
+model_size,1.331,MB,float32 weights only
+mac_per_window_full,9605632.0,multiply-accumulates,"one 70-cycle window, recovery enabled"
+mac_per_window_bypass,6935552.0,multiply-accumulates,"one 70-cycle window, recovery disabled"
+latency_window_full,5.397,ms,"batch 1, median"
+latency_window_bypass,2.616,ms,"batch 1, median, recovery disabled"
+latency_window_plain,2.672,ms,"batch 1, median, recovery and corrector disabled"
+latency_batch64_full,6.284,ms,"batch 64, median"
+throughput_engines_per_second,10183.9,engines/s,"batch 64, full path"
+latency_per_fleet,3.816,s,"707 engines, one window each, batch 1"
+rss_baseline,660.7,MB,interpreter and torch only
+peak_rss,1812.8,MB,process peak after load and benchmark

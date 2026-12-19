@@ -1,0 +1,23 @@
+{
+  "variant": "recovery_free",
+  "use_age": true,
+  "train_repair": false,
+  "seed": 42,
+  "best_epoch": 11,
+  "validation_clean_RMSE": 8.22249034444155,
+  "validation_mixed_RMSE": 9.483813292118532,
+  "validation_stuck_RMSE": 16.058395737125444,
+  "official_clean_capped_RMSE": 10.802832826662122,
+  "official_clean_capped_MAE": 6.920628201337649,
+  "official_clean_raw_RMSE": 20.956845516986785,
+  "plateau_alpha": 0.05,
+  "plateau_knee": 120.0,
+  "bundle_sha256": "8bafe2a33853edb33f5221ca221a17a0d18f3e1e1aed9d9699cfbea2e00f0d8c",
+  "source_bundle_sha256": "577cf22aec575a40b611c992b87fa3bf57f3a66c2f2f73a66ede3957e3459457",
+  "test_metrics_file": "test_metrics.csv",
+  "official_stuck_capped_RMSE_mean3": 14.38191794656705,
+  "internal_stuck_capped_RMSE_mean3": 14.78401986635293,
+  "official_mixed_capped_RMSE_mean3": 11.824200802865429,
+  "internal_mixed_capped_RMSE_mean3": 11.672299218560859,
+  "internal_clean_capped_RMSE": 11.658427837846425
+}

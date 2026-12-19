@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-14T08:35:43.511435+00:00",
+  "scope": "Post-freeze diagnostic on the exported artifact; no fitting, recalibration or selection.",
+  "bundle": "/home/vishal/D DRIVE/minor/cmapss-predictive-maintenance/artifacts/pooled_v10_paper_20261114_repaired/grace_rul_ALL.pt",
+  "bundle_sha256": "9b2b86ef0236351e1d4d68b6a9ea8a5909515ad454060129e1259ad8293aa2a8",
+  "device": "cuda",
+  "severity": 0.2,
+  "target_protocol": "capped_125",
+  "metric_space": "detection on altered-entry labels; reconstruction and displacement in original-linear units",
+  "evaluation_seed_rule": "config['validation_seed'] + 100000 + replicate (manuscript scheme)",
+  "official_benchmark_is_exploratory": true,
+  "outputs": {
+    "recovery_metrics.csv": "1e016f982f3e6eec0a96cbb89b592bbd0ffe93c760e88af1e4a31c134b62d032",
+    "recovery_summary.csv": "f9ee349d3d950ebb1a958c2f87a2446aafd4c8807d913b862491c59e31779d78"
+  }
+}

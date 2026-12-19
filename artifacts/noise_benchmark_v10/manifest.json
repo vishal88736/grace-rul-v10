@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-14T08:37:37.090638+00:00",
+  "protocol": "additive-gaussian-dropout-v1",
+  "scope": "Read-only measurement; no fitting, recalibration or selection.",
+  "bundle": "/home/vishal/D DRIVE/minor/cmapss-predictive-maintenance/artifacts/pooled_v10_paper_20261114_repaired/grace_rul_ALL.pt",
+  "bundle_sha256": "9b2b86ef0236351e1d4d68b6a9ea8a5909515ad454060129e1259ad8293aa2a8",
+  "bundle_frozen_sha256": "577cf22aec575a40b611c992b87fa3bf57f3a66c2f2f73a66ede3957e3459457",
+  "partitions": [
+    "official",
+    "heldout"
+  ],
+  "sigma_fraction_levels": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "dropout_rate_levels": [
+    0.0,
+    0.02,
+    0.05
+  ],
+  "noise_seed": 20261110,
+  "noise_scale_source": "fitting-only within-regime sensor scale (sensor_fault_scale)",
+  "settings_and_speeds_perturbed": false,
+  "target_protocol": "capped_125",
+  "device": "cuda",
+  "batch_size": 64,
+  "official_benchmark_is_exploratory": true,
+  "calibration_reused_not_refitted": true,
+  "data_hashes": {
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+    "test_FD002.txt": "de7b5bf7e998a985c378488480528b7c02cff1406a46740def362dda8d9b4e02",
+    "RUL_FD002.txt": "c851dd96a6ea6998d3c4a8f834d3c8013aa90e93a6ed950dc826ad0655b2906b",
+    "test_FD003.txt": "299babd63c8d987cef079c4a425429f33b3a34797d803bbe2ad48c29dbd0d790",
+    "RUL_FD003.txt": "df1e0566306b174a2de41c67a3e7a51877889598b78643fc3e5685259091b7cb",
+    "test_FD004.txt": "1dc675fff0624bac10786927c6715b37d1297657137400d2b1a3138d777a3ba5",
+    "RUL_FD004.txt": "196b836b85a95ac7fdbbf29c5fdf1657382eafa445644d114ffaaf50dc2975e1"
+  },
+  "outputs": {
+    "noise_metrics.csv": "2cbfccfb15248b2a0a717454dfc556d016e129907c920dd491b687d5947f0c63"
+  }
+}

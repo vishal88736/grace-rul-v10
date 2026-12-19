@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-14T08:35:03.721623+00:00",
+  "scope": "Post-freeze diagnostic on the exported artifact; no fitting, recalibration or component selection.",
+  "deployed_artifact_changed": false,
+  "bundle": "/home/vishal/D DRIVE/minor/cmapss-predictive-maintenance/artifacts/pooled_v10_paper_20261114_repaired/grace_rul_ALL.pt",
+  "bundle_sha256": "9b2b86ef0236351e1d4d68b6a9ea8a5909515ad454060129e1259ad8293aa2a8",
+  "variants": {
+    "full": {},
+    "bypass": {
+      "use_repair": false
+    },
+    "no_correction": {
+      "use_correction": false
+    },
+    "plain": {
+      "use_repair": false,
+      "use_correction": false
+    }
+  },
+  "summary_rule": "clean has no corruption; every other condition averages its replicates",
+  "severity_primary": 0.2,
+  "evaluation_seed_rule": "config['validation_seed'] + 100000 + replicate (manuscript scheme)",
+  "target_protocol": "capped_125",
+  "device": "cuda",
+  "official_benchmark_is_exploratory": true,
+  "outputs": {
+    "ablation_metrics.csv": "45113e0de89e0ae5ba7c58bdb600e659d009c896e1e951f79c55a76cf09b4b5d",
+    "ablation_summary.csv": "2361a522bf6ae5b3bafb523f703032a4478e707014619a09a739fce3210e971d"
+  }
+}

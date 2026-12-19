@@ -1,0 +1,34 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+minor/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / frontend
+node_modules/
+website/dist/
+
+# Local secrets & OS files
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local raw data / weights (not archived here)
+*.log
+*.pt
+*.pth
+*.ckpt
+/data/

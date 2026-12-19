@@ -1,0 +1,50 @@
+{
+  "cqr_qhat_engine_max": 30.925250183459127,
+  "fixed_width_q90_engine_max": 34.60479736328125,
+  "calibration_engines": 35,
+  "rank_k": 33,
+  "intervals": [
+    {
+      "partition": "official",
+      "method": "adaptive_engine_max_90 (paper, saved)",
+      "coverage": 0.9971711456859972,
+      "mean_width": 89.52114669214727,
+      "median_width": 76.95908382899665
+    },
+    {
+      "partition": "official",
+      "method": "fixed_width_engine_max_90",
+      "coverage": 0.9816124469589816,
+      "mean_width": 64.97693398548488,
+      "median_width": 69.2095947265625
+    },
+    {
+      "partition": "official",
+      "method": "conformalized_quantile_regression_90",
+      "coverage": 0.9985855728429985,
+      "mean_width": 80.76510471575244,
+      "median_width": 79.84822566149155
+    },
+    {
+      "partition": "internal",
+      "method": "adaptive_engine_max_90 (paper, saved)",
+      "coverage": 0.993801652892562,
+      "mean_width": 88.72288993273773,
+      "median_width": 76.95908382899665
+    },
+    {
+      "partition": "internal",
+      "method": "fixed_width_engine_max_90",
+      "coverage": 0.9896694214876033,
+      "mean_width": 66.16246555339207,
+      "median_width": 69.2095947265625
+    },
+    {
+      "partition": "internal",
+      "method": "conformalized_quantile_regression_90",
+      "coverage": 0.9917355371900827,
+      "mean_width": 84.49573868753866,
+      "median_width": 84.49362276593746
+    }
+  ]
+}

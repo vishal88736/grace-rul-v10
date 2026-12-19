@@ -1,0 +1,328 @@
+[
+  {
+    "model": "cnn_gru",
+    "best_epoch": 5,
+    "selection_clean_capped_RMSE_pre_plateau": 13.604806374316839,
+    "plateau_alpha": 0.15000000000000002,
+    "plateau_knee": 105.0,
+    "rows": [
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "clean",
+        "severity": 0.0,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 16.182098929812096,
+        "capped_MAE": 10.617975807091423,
+        "raw_RMSE": 56.55394279645667
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 23.866959584243034,
+        "capped_MAE": 16.007959946325002,
+        "raw_RMSE": 60.51423330282696
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 484,
+        "capped_RMSE": 21.263219829830003,
+        "capped_MAE": 14.074864446525732,
+        "raw_RMSE": 59.17639372283765
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 484,
+        "capped_RMSE": 25.671978085548755,
+        "capped_MAE": 16.27626359482442,
+        "raw_RMSE": 61.44357184616214
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 19.620936249396923,
+        "capped_MAE": 12.530497091466728,
+        "raw_RMSE": 59.27825122921071
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 484,
+        "capped_RMSE": 17.024653611400336,
+        "capped_MAE": 11.452020101507834,
+        "raw_RMSE": 57.02180698298326
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 484,
+        "capped_RMSE": 17.495391784706428,
+        "capped_MAE": 11.650324264735229,
+        "raw_RMSE": 57.50123301946823
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "clean",
+        "severity": 0.0,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 14.396976945040924,
+        "capped_MAE": 10.041244663173778,
+        "raw_RMSE": 23.92578054554156
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 22.69864828083936,
+        "capped_MAE": 15.35844598045781,
+        "raw_RMSE": 31.38891871195488
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 707,
+        "capped_RMSE": 21.97621551610207,
+        "capped_MAE": 14.947933611303274,
+        "raw_RMSE": 30.57806117135086
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 707,
+        "capped_RMSE": 21.18686909382283,
+        "capped_MAE": 14.532606734649466,
+        "raw_RMSE": 29.920769448725423
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 17.271492124393895,
+        "capped_MAE": 11.61521632748918,
+        "raw_RMSE": 26.1023750839576
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 707,
+        "capped_RMSE": 17.750590035722983,
+        "capped_MAE": 12.029891073720629,
+        "raw_RMSE": 26.226397928333444
+      },
+      {
+        "model": "cnn_gru",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 707,
+        "capped_RMSE": 16.660564675910628,
+        "capped_MAE": 11.513206033288506,
+        "raw_RMSE": 25.707927165002232
+      }
+    ]
+  },
+  {
+    "model": "transformer",
+    "best_epoch": 10,
+    "selection_clean_capped_RMSE_pre_plateau": 10.303399935031344,
+    "plateau_alpha": 0.05,
+    "plateau_knee": 120.0,
+    "rows": [
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "clean",
+        "severity": 0.0,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 13.21124132396871,
+        "capped_MAE": 8.123422431157639,
+        "raw_RMSE": 54.872552771107244
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 16.234326819950965,
+        "capped_MAE": 10.206789023422997,
+        "raw_RMSE": 55.95556845082901
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 484,
+        "capped_RMSE": 16.226282572097034,
+        "capped_MAE": 10.209872108747152,
+        "raw_RMSE": 56.39840227707661
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 484,
+        "capped_RMSE": 18.387328915223797,
+        "capped_MAE": 10.945026260171055,
+        "raw_RMSE": 56.65504325088858
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 484,
+        "capped_RMSE": 14.601600992301359,
+        "capped_MAE": 8.839734624042983,
+        "raw_RMSE": 55.50389100088327
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 484,
+        "capped_RMSE": 13.772615114573236,
+        "capped_MAE": 8.495865539381326,
+        "raw_RMSE": 55.2026751269794
+      },
+      {
+        "model": "transformer",
+        "partition": "internal",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 484,
+        "capped_RMSE": 13.76780082050157,
+        "capped_MAE": 8.608444479969908,
+        "raw_RMSE": 55.1808916110016
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "clean",
+        "severity": 0.0,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 12.126129843933972,
+        "capped_MAE": 8.323439174123331,
+        "raw_RMSE": 21.564322792358656
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 15.822576086535129,
+        "capped_MAE": 10.812378799122834,
+        "raw_RMSE": 24.469970744822646
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 707,
+        "capped_RMSE": 15.734471073064848,
+        "capped_MAE": 10.51207230957765,
+        "raw_RMSE": 24.49458331400297
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "stuck",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 707,
+        "capped_RMSE": 14.79862447597843,
+        "capped_MAE": 10.185619121832083,
+        "raw_RMSE": 23.666607887193866
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 0,
+        "N": 707,
+        "capped_RMSE": 13.138177445244997,
+        "capped_MAE": 8.987025544060002,
+        "raw_RMSE": 22.184689729625934
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 1,
+        "N": 707,
+        "capped_RMSE": 13.29882803898789,
+        "capped_MAE": 9.277226718176879,
+        "raw_RMSE": 22.54576583117216
+      },
+      {
+        "model": "transformer",
+        "partition": "official",
+        "family_fault": "mixed",
+        "severity": 0.2,
+        "replicate": 2,
+        "N": 707,
+        "capped_RMSE": 13.297275361004443,
+        "capped_MAE": 9.11919417543155,
+        "raw_RMSE": 22.4552817349376
+      }
+    ]
+  }
+]

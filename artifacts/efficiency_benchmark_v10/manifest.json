@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-14T08:33:39.091761+00:00",
+  "scope": "Wall-clock measurement of this machine; not a hardware-independent claim.",
+  "bundle": "/home/vishal/D DRIVE/minor/cmapss-predictive-maintenance/artifacts/pooled_v10_paper_20261114_repaired/grace_rul_ALL.pt",
+  "bundle_sha256": "9b2b86ef0236351e1d4d68b6a9ea8a5909515ad454060129e1259ad8293aa2a8",
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "repeats": 30,
+  "sequence_length": 70,
+  "python": "3.12.14",
+  "processor": "x86_64",
+  "multiply_accumulates_note": "torch FlopCounterMode counts multiply-accumulates for supported ops only; it is a complexity proxy, not total energy or memory traffic.",
+  "outputs": {
+    "efficiency_metrics.csv": "d2e77482b56177f54ebe474c477a5a1e1980048573a1a40dfefe72bebc2220d8"
+  }
+}
